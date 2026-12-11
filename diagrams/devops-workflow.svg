@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#ffffff"/>
+  <text x="600" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#17243a">DevOps Workflow</text>
+
+  <g font-family="Arial, sans-serif" font-size="20" text-anchor="middle">
+    <rect x="28" y="130" width="130" height="112" rx="16" fill="#f8fbff" stroke="#70a4df" stroke-width="4"/>
+    <text x="93" y="174" font-weight="700">Source</text>
+    <text x="93" y="204" font-weight="700">Code</text>
+
+    <rect x="202" y="130" width="130" height="112" rx="16" fill="#f8fbff" stroke="#70a4df" stroke-width="4"/>
+    <text x="267" y="174" font-weight="700">Git /</text>
+    <text x="267" y="204" font-weight="700">GitHub</text>
+
+    <rect x="376" y="130" width="130" height="112" rx="16" fill="#f8fbff" stroke="#70a4df" stroke-width="4"/>
+    <text x="441" y="174" font-weight="700">CI:</text>
+    <text x="441" y="204" font-weight="700">Migrate</text>
+
+    <rect x="550" y="130" width="130" height="112" rx="16" fill="#f8fbff" stroke="#70a4df" stroke-width="4"/>
+    <text x="615" y="174" font-weight="700">Build &amp;</text>
+    <text x="615" y="204" font-weight="700">Test</text>
+
+    <rect x="724" y="130" width="130" height="112" rx="16" fill="#f8fbff" stroke="#70a4df" stroke-width="4"/>
+    <text x="789" y="174" font-weight="700">Package</text>
+
+    <rect x="898" y="130" width="130" height="112" rx="16" fill="#f8fbff" stroke="#70a4df" stroke-width="4"/>
+    <text x="963" y="174" font-weight="700">CD:</text>
+    <text x="963" y="204" font-weight="700">Release</text>
+
+    <rect x="1072" y="130" width="130" height="112" rx="16" fill="#f8fbff" stroke="#70a4df" stroke-width="4"/>
+    <text x="1137" y="174" font-weight="700">Production</text>
+
+    <g stroke="#8faeca" stroke-width="5" stroke-linecap="round">
+      <line x1="158" y1="186" x2="202" y2="186"/>
+      <line x1="332" y1="186" x2="376" y2="186"/>
+      <line x1="506" y1="186" x2="550" y2="186"/>
+      <line x1="680" y1="186" x2="724" y2="186"/>
+      <line x1="854" y1="186" x2="898" y2="186"/>
+      <line x1="1028" y1="186" x2="1072" y2="186"/>
+    </g>
+  </g>
+
+  <rect x="28" y="330" width="520" height="150" rx="18" fill="#eef7ff" stroke="#edf3fa" stroke-width="3"/>
+  <rect x="28" y="330" width="8" height="150" rx="4" fill="#1767a6"/>
+  <text x="70" y="376" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17243a">Continuous Integration (CI)</text>
+  <text x="70" y="416" font-family="Arial, sans-serif" font-size="19" fill="#44536a">Frequently integrate code changes and automatically</text>
+  <text x="70" y="446" font-family="Arial, sans-serif" font-size="19" fill="#44536a">build/test them.</text>
+
+  <rect x="652" y="330" width="520" height="150" rx="18" fill="#eefbf3" stroke="#edf3fa" stroke-width="3"/>
+  <rect x="652" y="330" width="8" height="150" rx="4" fill="#3b9b65"/>
+  <text x="694" y="376" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17243a">Continuous Delivery vs Deployment</text>
+  <text x="694" y="416" font-family="Arial, sans-serif" font-size="19" fill="#44536a">Deliver or deploy a validated build automatically</text>
+  <text x="694" y="446" font-family="Arial, sans-serif" font-size="19" fill="#44536a">to the target environment.</text>
+
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17243a">Save as: diagrams/devops-workflow.png</text>
+</svg>
